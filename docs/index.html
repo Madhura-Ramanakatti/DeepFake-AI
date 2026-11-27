@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080b14">
+    <meta name="description" content="A visual preview of the DeepFake AI multimodel media analysis platform.">
+    <title>DeepFake AI | GitHub Pages Preview</title>
+    <link rel="stylesheet" href="assets/site.css">
+    <script src="assets/site.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#top" aria-label="DeepFake AI home">
+            <span class="brand-mark" aria-hidden="true">D</span>
+            <span>DeepFake<span class="brand-accent">AI</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span class="sr-only">Toggle navigation</span>
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+            <a href="#features">Capabilities</a>
+            <a href="#scanner">Scanner preview</a>
+            <a class="nav-cta" href="#scanner">Explore the preview <span aria-hidden="true">↗</span></a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero section-wrap">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> MULTIMODEL MEDIA ANALYSIS</p>
+                <h1>Detect the fake.<br><span>Trust the real.</span></h1>
+                <p class="hero-description">
+                    A clearer way to explore digital authenticity. See how two independent AI
+                    models work together to assess manipulated and AI-generated media.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#scanner">View scanner preview <span aria-hidden="true">→</span></a>
+                    <a class="text-link" href="#features">Discover the platform <span aria-hidden="true">↓</span></a>
+                </div>
+                <p class="hero-note"><span aria-hidden="true">✦</span> Academic project · Flask-powered analysis</p>
+            </div>
+
+            <div class="hero-visual">
+                <img src="assets/scan-art.svg" alt="Illustration of a media frame being scanned by an AI system">
+                <div class="visual-caption">
+                    <span class="live-indicator"></span>
+                    <span><strong>Analysis interface</strong><small>Dual-pillar model concept</small></span>
+                    <span class="caption-arrow" aria-hidden="true">↗</span>
+                </div>
+            </div>
+            <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+            <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+        </section>
+
+        <section class="capabilities section-wrap" id="features">
+            <div class="section-heading">
+                <p class="eyebrow">A CLOSER LOOK</p>
+                <h2>Built to examine media<br><span>from two angles.</span></h2>
+                <p>The Flask application combines separate model perspectives to make its analysis easier to explore.</p>
+            </div>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-icon icon-teal" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M4 5.5h16v13H4z"/><circle cx="12" cy="11" r="3"/><path d="M7 18.5l2.5-2.5m7.5 2.5-2.5-2.5"/></svg>
+                    </div>
+                    <p class="card-index">01 / FACIAL INTEGRITY</p>
+                    <h3>Manipulation signals</h3>
+                    <p>One model looks for signs associated with facial edits, swaps, and other visual tampering.</p>
+                    <span class="card-foot"><span></span> Facial analysis model</span>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon icon-violet" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M12 3.5 20 8v8l-8 4.5L4 16V8z"/><path d="m8 12 2.5 2.5L16 9"/></svg>
+                    </div>
+                    <p class="card-index">02 / SYNTHETIC MEDIA</p>
+                    <h3>AI-generated imagery</h3>
+                    <p>A second model assesses whether an image may show patterns associated with generative AI.</p>
+                    <span class="card-foot"><span></span> Synthetic image model</span>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon icon-blue" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M5 18.5V12m7 6.5V5.5m7 13v-10"/><path d="M3 19.5h18"/></svg>
+                    </div>
+                    <p class="card-index">03 / REVIEW</p>
+                    <h3>One clear summary</h3>
+                    <p>Review both model perspectives together with a combined interpretation of the results.</p>
+                    <span class="card-foot"><span></span> Explainable results view</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="scanner-section" id="scanner">
+            <div class="section-wrap scanner-wrap">
+                <div class="section-heading scanner-heading">
+                    <p class="eyebrow">THE SCANNER</p>
+                    <h2>A preview of the<br><span>analysis workspace.</span></h2>
+                    <p>This panel shows the scanner layout. It does not upload files or run a detection model.</p>
+                </div>
+                <div class="backend-notice" role="note">
+                    <span class="notice-icon" aria-hidden="true">i</span>
+                    <p><strong>Static preview — backend required</strong><br>
+                    Upload and detection features need the Flask backend and won’t work on GitHub Pages.</p>
+                </div>
+                <div class="scanner-panel">
+                    <div class="scanner-panel-top">
+                        <div>
+                            <span class="panel-kicker">MEDIA ANALYSIS</span>
+                            <h3>Dual-Pillar Scanner</h3>
+                        </div>
+                        <span class="preview-tag"><span></span> PREVIEW ONLY</span>
+                    </div>
+                    <div class="scanner-content">
+                        <div class="upload-preview" aria-disabled="true">
+                            <div class="upload-symbol" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5"/><path d="M5 14.5v4A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-4"/></svg>
+                            </div>
+                            <h4>Upload your media</h4>
+                            <p>Choose an image or video to begin an analysis</p>
+                            <button class="button choose-button" type="button" disabled>Choose a file</button>
+                            <span class="upload-hint">File selection is unavailable in this preview</span>
+                        </div>
+                        <div class="model-preview">
+                            <p class="model-heading">ANALYSIS MODELS <span>2 PILLARS</span></p>
+                            <div class="model-row">
+                                <span class="model-number">01</span>
+                                <span class="model-mark mark-teal" aria-hidden="true">◉</span>
+                                <span class="model-copy"><strong>Facial manipulation</strong><small>Face edits &amp; boundary artifacts</small></span>
+                                <span class="model-status">READY</span>
+                            </div>
+                            <div class="model-row">
+                                <span class="model-number">02</span>
+                                <span class="model-mark mark-violet" aria-hidden="true">✳</span>
+                                <span class="model-copy"><strong>Synthetic AI image</strong><small>Generative image patterns</small></span>
+                                <span class="model-status">READY</span>
+                            </div>
+                            <div class="result-placeholder">
+                                <span class="result-lock" aria-hidden="true">⌑</span>
+                                <span><strong>Analysis results appear here</strong><small>Connect the Flask backend to run a scan.</small></span>
+                            </div>
+                            <button class="button analyze-button" type="button" disabled>Run detection <span aria-hidden="true">→</span></button>
+                        </div>
+                    </div>
+                </div>
+                <p class="scanner-footnote">For live uploads and model inference, run the original Flask application locally.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="#top">
+            <span class="brand-mark" aria-hidden="true">D</span>
+            <span>DeepFake<span class="brand-accent">AI</span></span>
+        </a>
+        <p>© 2026 DeepFake AI <span>·</span> Academic project</p>
+        <a class="back-top" href="#top">Back to top ↑</a>
+    </footer>
+</body>
+</html>
