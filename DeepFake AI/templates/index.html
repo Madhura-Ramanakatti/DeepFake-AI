@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DeepFake AI | Detection Platform</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="/" class="logo">DeepFake<span>AI</span></a>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#features">Features</a>
+            <a href="/scanner" class="nav-button">Start Detection</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="badge">AI-POWERED MEDIA ANALYSIS</span>
+
+                <h1>
+                    Detect the Fake.<br>
+                    <span>Trust the Real.</span>
+                </h1>
+
+                <p>
+                    Analyze digital media with a clean, intuitive interface
+                    designed to help identify potentially manipulated content.
+                </p>
+
+                <a href="/scanner" class="primary-button">
+                    Launch AI Scanner →
+                </a>
+
+                <p class="disclaimer">
+                    Results depend on the detection model and available evidence.
+                </p>
+            </div>
+
+            <div class="hero-card">
+                <div class="card-icon">✦</div>
+
+                <p class="card-label">MEDIA ANALYSIS</p>
+                <h2>DeepFake Detection</h2>
+
+                <div class="status-row">
+                    <span class="status-dot"></span>
+                    <span>Scanner interface ready</span>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill"></div>
+                </div>
+
+                <p class="card-footer">
+                    Upload media to begin analysis
+                </p>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="section-heading">
+                <span class="badge">OUR CAPABILITIES</span>
+                <h2>Built for digital authenticity</h2>
+                <p>Explore the core features of the platform.</p>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">⌕</div>
+                    <h3>Media Analysis</h3>
+                    <p>
+                        Prepare supported media for analysis through
+                        the scanner interface.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">◈</div>
+                    <h3>Clear Results</h3>
+                    <p>
+                        Display analysis results and available confidence
+                        information in an understandable format.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">⬡</div>
+                    <h3>Simple Workflow</h3>
+                    <p>
+                        Use a straightforward interface to select media
+                        and review the outcome.
+                    </p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 DeepFake AI | Academic Project</p>
+        <p>AI-assisted media analysis</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+</html>

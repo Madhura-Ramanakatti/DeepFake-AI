@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Multimodel Scanner | DeepFake AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="/" class="logo">DeepFake<span>AI</span></a>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/scanner" class="nav-button">Scanner</a>
+        </nav>
+    </header>
+
+    <main class="scanner-page">
+
+        <section class="scanner-heading">
+            <span class="badge">MULTIMODEL DETECTION PLATFORM</span>
+
+            <h1>Dual-Pillar <span>DeepFake Scanner</span></h1>
+
+            <p>
+                Analyze media across two independent neural networks: Facial Manipulation & Synthetic AI Generation.
+            </p>
+        </section>
+
+        <!-- Multimodel Scope & Architecture Notice -->
+        <div style="max-width: 680px; margin: 0 auto 25px auto; padding: 18px 22px; border-radius: 12px; background: rgba(24, 34, 53, 0.7); border: 1px solid var(--border); text-align: left;">
+            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px;">
+                <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: rgba(66, 223, 208, 0.15); color: var(--accent-light); font-weight: 700; font-size: 13px;">✓</span>
+                <strong style="color: var(--text); font-size: 14px; letter-spacing: 0.5px;">Multimodel Architecture: Dual-Pillars Active</strong>
+            </div>
+            <p style="color: var(--muted); font-size: 13px; line-height: 1.6; margin-bottom: 8px;">
+                Your uploads are evaluated simultaneously by two independent, locally hosted Vision Transformer models to detect both facial tampering and full-canvas synthetic AI generation.
+            </p>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; font-size: 12px; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 8px;">
+                <div>
+                    <span style="color: var(--accent-light); font-weight: 700;">Pillar 1 (Facial ViT):</span>
+                    <span style="color: var(--muted);"> Detects face swaps, splicing seams, and facial boundary manipulation (Celeb-DF).</span>
+                </div>
+                <div>
+                    <span style="color: #6c5ce7; font-weight: 700;">Pillar 2 (Synthetic ViT):</span>
+                    <span style="color: var(--muted);"> Detects full-canvas generative AI art and photography (Midjourney, Stable Diffusion, DALL-E).</span>
+                </div>
+            </div>
+        </div>
+
+        <section class="upload-card">
+
+            <div class="upload-symbol">↑</div>
+
+            <h2>Upload your media</h2>
+
+            <p class="upload-description">
+                Drag and drop a file here or choose one from your device.
+            </p>
+
+            <form id="upload-form">
+
+                <label for="media-file" class="file-button">
+                    Choose File
+                </label>
+
+                <input
+                    type="file"
+                    id="media-file"
+                    name="media"
+                    accept="image/*,video/*"
+                    hidden
+                >
+
+                <p id="file-name" class="file-name">
+                    No file selected
+                </p>
+
+                <button type="submit" id="analyze-button"
+                        class="primary-button">
+                    Prepare Analysis →
+                </button>
+
+            </form>
+
+            <div id="preview-container" class="preview-container" hidden>
+                <img id="image-preview" alt="Selected image preview" hidden>
+                <video id="video-preview" controls hidden></video>
+            </div>
+
+            <div id="result-message" class="result-message" role="status"
+                 aria-live="polite"></div>
+
+            <p class="disclaimer">
+                Model confidence reflects statistical certainty based on respective training benchmarks, not guaranteed ground-truth accuracy. Video synthetic screening evaluates 3 distributed keyframes.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 DeepFake AI | Multimodel Academic Platform</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/scanner.js') }}"></script>
+
+</body>
+</html>

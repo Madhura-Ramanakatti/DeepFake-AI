@@ -1,0 +1,16 @@
+.venv*/
+**/.venv*/
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.cache/
+**/.cache/
+cache/
+**/cache/
+.env
+.env.*
+!.env.example
+DeepFake AI/uploads/
+*.safetensors
